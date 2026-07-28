@@ -1,0 +1,18 @@
+[package]
+name = "robot_bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Optional TCP frame sender / demo streamer for slam-viewer"
+
+[[bin]]
+name = "robot_bridge"
+path = "src/main.rs"
+
+[dependencies]
+protocol = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { version = "4", features = ["derive"] }

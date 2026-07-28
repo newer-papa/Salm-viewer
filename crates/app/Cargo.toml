@@ -1,0 +1,25 @@
+[package]
+name = "slam-viewer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "2D SLAM point-cloud / trajectory viewer with TCP live and session replay"
+
+[[bin]]
+name = "slam-viewer"
+path = "src/main.rs"
+
+[dependencies]
+protocol = { workspace = true }
+storage = { workspace = true }
+net = { workspace = true }
+scene = { workspace = true }
+egui = { workspace = true }
+eframe = { workspace = true }
+rfd = { workspace = true }
+directories = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
